@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Screenshots (auto-generated)
+screenshots/
+
+# Calibration data (user-specific)
+calibration.txt
+menu_calibration.txt
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Virtual environment
+venv/
+.env
+
+# PyAutoGUI fail-safe
